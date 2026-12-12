@@ -1,0 +1,6 @@
+{
+  "name": "NŌR LIVING",
+  "description": "건축적 가구, 조명 및 홈 오브제 큐레이션 온라인 스토어 — NŌR LIVING",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
